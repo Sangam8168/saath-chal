@@ -1,29 +1,46 @@
 {
   "expo": {
-    "name": "saath-chal",
+    "name": "aidKRIYA Walker",
     "slug": "saath-chal",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "scheme": "aidkriya",
+    "description": "Connect with trusted, vetted walkers in your area. Stay active, safe, and social—one step at a time. Join aidKRIYA Walker today.",
+    "owner": "GnSkD Foundation",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "org.gnskd.aidkriya"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "org.gnskd.aidkriya"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "meta": {
+        "title": "aidKRIYA Walker - Find Your Perfect Walking Companion",
+        "description": "Connect with trusted, vetted walkers in your area. Stay active, safe, and social—one step at a time.",
+        "image": "https://lovable.dev/opengraph-image-p98pqg.png",
+        "twitter": {
+          "card": "summary_large_image",
+          "site": "@aidkriya",
+          "title": "aidKRIYA Walker - Walking Companion Platform",
+          "description": "Safe, social, and purposeful walking experiences. Connect with verified walkers today.",
+          "image": "https://lovable.dev/opengraph-image-p98pqg.png"
+        }
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "YOUR-PROJECT-ID"
+      }
+    },
+    "plugins": []
   }
 }
